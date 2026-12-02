@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NS Folio | Intern Portfolio: Web, Performance &amp; Accessibility</title>
+  <meta name="description" content="NS Folio is the portfolio of a young web intern focused on fast, accessible and beautifully crafted websites.">
+  <meta name="theme-color" content="#0a0c13">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="css/styles.min.css" as="style">
+  <link rel="stylesheet" href="css/styles.min.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="#top" aria-label="NS Folio, home">
+        <span class="mark" aria-hidden="true">NS</span>
+        <span>Folio</span>
+      </a>
+      <nav aria-label="Primary">
+        <ul class="nav">
+          <li><a href="#work">Work</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#process">Process</a></li>
+          <li><a href="#results">Results</a></li>
+          <li><a class="nav-cta" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section id="top" class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">Web Intern &middot; Available for opportunities</p>
+          <h1 id="hero-title">Fast, inclusive websites, <span class="accent">crafted with care.</span></h1>
+          <p class="lead">I build semantic, keyboard-friendly and lightning-quick interfaces. Every page is designed so that everyone can use it, on any device, on any connection.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#work">View my work</a>
+            <a class="btn btn-ghost" href="#contact">Get in touch</a>
+          </div>
+        </div>
+        <svg class="art" viewBox="0 0 320 320" aria-hidden="true" focusable="false">
+          <defs>
+            <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#d4b06a"/>
+              <stop offset="1" stop-color="#8a6a2f"/>
+            </linearGradient>
+          </defs>
+          <circle cx="160" cy="160" r="150" fill="none" stroke="#262b3b" stroke-width="2"/>
+          <circle cx="160" cy="160" r="110" fill="none" stroke="#262b3b" stroke-width="2"/>
+          <rect x="70" y="70" width="180" height="180" rx="36" fill="url(#g)"/>
+          <path d="M112 212V108l56 70V108M204 140c0-14-10-22-24-22s-24 8-24 20c0 28 48 18 48 46 0 12-10 20-24 20s-24-8-24-22" fill="none" stroke="#14100a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+    </section>
+
+    <section id="work" class="section" aria-labelledby="work-title">
+      <div class="wrap">
+        <h2 id="work-title">Selected work</h2>
+        <p class="sub">Three projects that show how performance and accessibility shape every decision.</p>
+        <ul class="cards">
+          <li>
+            <article class="card">
+              <p class="tag">Performance</p>
+              <h3>Lumen Landing</h3>
+              <p>A marketing page rebuilt with zero render-blocking scripts, system fonts and inline SVG, cutting page weight by over 90%.</p>
+            </article>
+          </li>
+          <li>
+            <article class="card">
+              <p class="tag">Accessibility</p>
+              <h3>Clearpath Dashboard</h3>
+              <p>A data dashboard with full keyboard navigation, visible focus states, ARIA live regions and AAA-level text contrast.</p>
+            </article>
+          </li>
+          <li>
+            <article class="card">
+              <p class="tag">Design System</p>
+              <h3>Atlas UI Kit</h3>
+              <p>A tiny, token-driven component library with consistent spacing, reusable classes and almost no CSS redundancy.</p>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="skills" class="section alt" aria-labelledby="skills-title">
+      <div class="wrap">
+        <h2 id="skills-title">Skills &amp; toolkit</h2>
+        <p class="sub">What I use every day to ship quality front-end work.</p>
+        <ul class="chips">
+          <li>Semantic HTML5</li>
+          <li>Modern CSS</li>
+          <li>WCAG 2.2 AA</li>
+          <li>ARIA patterns</li>
+          <li>Core Web Vitals</li>
+          <li>Lighthouse</li>
+          <li>axe DevTools</li>
+          <li>WAVE</li>
+          <li>WebPageTest</li>
+          <li>Git &amp; GitHub</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="process" class="section" aria-labelledby="process-title">
+      <div class="wrap">
+        <h2 id="process-title">How I work</h2>
+        <ol class="steps">
+          <li><h3>Audit</h3><p>Run Lighthouse, axe and WAVE to find real bottlenecks and barriers before touching code.</p></li>
+          <li><h3>Structure</h3><p>Use landmarks, a logical heading order and native elements so screen readers get a clear map.</p></li>
+          <li><h3>Optimise</h3><p>Minify CSS, avoid blocking resources, skip heavy images and keep the DOM small.</p></li>
+          <li><h3>Verify</h3><p>Re-test with tools and a keyboard, then document every gain in a clear report.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="results" class="section alt" aria-labelledby="results-title">
+      <div class="wrap">
+        <h2 id="results-title">Results this site targets</h2>
+        <p class="sub">Target Lighthouse scores for this page.</p>
+        <dl class="stats">
+          <div><dt>Performance</dt><dd>100</dd></div>
+          <div><dt>Accessibility</dt><dd>100</dd></div>
+          <div><dt>Best Practices</dt><dd>100</dd></div>
+          <div><dt>SEO</dt><dd>100</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="contact" class="section" aria-labelledby="contact-title">
+      <div class="wrap narrow">
+        <h2 id="contact-title">Let&rsquo;s work together</h2>
+        <p class="sub">Send a message and I&rsquo;ll reply within two working days.</p>
+        <form action="mailto:hello@example.com" method="post" enctype="text/plain">
+          <div class="field">
+            <label for="name">Full name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-hint">
+            <p id="email-hint" class="hint">We&rsquo;ll only use this to reply to you.</p>
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">Send message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap foot">
+      <p>&copy; 2026 NS Folio. Built for speed and for everyone.</p>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+</body>
+</html>
